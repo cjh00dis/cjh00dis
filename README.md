@@ -15,3 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 [![TokenPhage](https://api.tokenphage.com/badge/cjh00dis)](https://github.com/TOKENPHAGE)
+[![Tokenphage](https://api.tokenphage.com/badge/<your-github-name>?theme=grass-claude)](https://github.com/TOKENPHAGE)
